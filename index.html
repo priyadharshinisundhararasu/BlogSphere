@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Blog</h1>
+    <p>Ideas, Learning & Inspiration</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<button id="themeButton" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<main id="home">
+    <h2>Latest Blog Posts</h2>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search blogs..."
+        oninput="searchBlogs()"
+    >
+
+    <div class="filters">
+        <button onclick="filterBlogs('all')">All</button>
+        <button onclick="filterBlogs('technology')">Technology</button>
+        <button onclick="filterBlogs('education')">Education</button>
+        <button onclick="filterBlogs('lifestyle')">Lifestyle</button>
+    </div>
+
+    <div class="blog-container">
+
+        <article class="blog-card" data-category="technology">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Technology">
+            <div class="card-content">
+                <h3>Technology in Our Life</h3>
+                <p>Discover how technology changes our everyday life.</p>
+                <button onclick="readMore('technology')">Read More</button>
+            </div>
+        </article>
+
+        <article class="blog-card" data-category="education">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800" alt="Education">
+            <div class="card-content">
+                <h3>Importance of Education</h3>
+                <p>Education helps us build knowledge and confidence.</p>
+                <button onclick="readMore('education')">Read More</button>
+            </div>
+        </article>
+
+        <article class="blog-card" data-category="lifestyle">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800" alt="Lifestyle">
+            <div class="card-content">
+                <h3>Healthy Lifestyle</h3>
+                <p>Simple habits can make our lives healthier.</p>
+                <button onclick="readMore('lifestyle')">Read More</button>
+            </div>
+        </article>
+
+    </div>
+    <p id="noResults" hidden>No blogs found.</p>
+</main>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Welcome to My Blog! This website shares ideas about technology,
+    education, and lifestyle. Keep learning and growing every day.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <p id="formStatus"></p>
+</section>
+
+<footer>
+    <p>© 2026 My Blog Website | Created with HTML, CSS & JavaScript</p>
+</footer>
+
+<div id="articleModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+        <button class="close-button" onclick="closeArticle()">✖️</button>
+        <h2 id="articleTitle"></h2>
+        <p id="articleText"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
