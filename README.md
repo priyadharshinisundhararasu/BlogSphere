@@ -80,4 +80,4 @@ To develop a full-stack blogging platform with secure authentication, database i
 
 Priyadharshini S
 
-Full Stack Web Development Project – Codomax Digital Solutions.
+Full Stack Web Development Project – Codomax Digital Solutions. 
